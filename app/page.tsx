@@ -119,7 +119,7 @@ export default function Home() {
 
             <div className="grid gap-4">
               <ContactCard icon={<Mail size={20} />} label="ceo@doxxing.cc" description="Work" />
-              <ContactCard icon={<MessageSquare size={20} />} label="@tearsrushing" description="Discord" />
+              <ContactCard icon={<MessageSquare size={20} />} label="@mysqltable" description="Discord" />
             </div>
           </section>
 
